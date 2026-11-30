@@ -1,0 +1,30 @@
+{
+  "name": "mit-a10-magnus",
+  "version": "1.0.0",
+  "description": "bu bizning loyihamiz",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "train": "nodemon train.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pazlidinov/MIT-A10-Magnus.git"
+  },
+  "author": "Magnus",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pazlidinov/MIT-A10-Magnus/issues"
+  },
+  "homepage": "https://github.com/pazlidinov/MIT-A10-Magnus#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "espress": "^0.0.0",
+    "express": "^4.17.3"
+  }
+}
