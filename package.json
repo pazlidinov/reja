@@ -25,6 +25,7 @@
   "dependencies": {
     "ejs": "^7.0.2",
     "espress": "^0.0.0",
-    "express": "^4.17.3"
+    "express": "^4.17.3",
+    "mongodb": "^3.2.6"
   }
 }
