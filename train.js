@@ -78,15 +78,32 @@
 // MASALAN countLetter("e", "engineer") 3ni return qiladi.
 
 // masalani yechimi:
-function countLetter(shortString, mainString) {
-    let i = 0;
-    let count = -1;
-    while (i !== -1) {
-        i = mainString.indexOf(shortString)
-        mainString = mainString.slice(i + shortString.length, mainString.length);
-        count++;
-    };
+// function countLetter(shortString, mainString) {
+//     let i = 0;
+//     let count = -1;
+//     while (i !== -1) {
+//         i = mainString.indexOf(shortString)
+//         mainString = mainString.slice(i + shortString.length, mainString.length);
+//         count++;
+//     };
+//     return count;
+// }
+// const result = countLetter("e", "engineer");
+// console.log(result);
+
+// TASK B: 
+
+// Shunday function tuzing, u 1ta string parametrga ega bolsin, hamda osha stringda qatnashgan raqamlarni sonini bizga return qilsin.
+// MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.
+
+// masalani yechimi:
+
+function countDigits(mainString) {
+    let count = 0;
+    for (s of mainString) {
+        if (Number(s) || s == '0') count++;
+    }
+    console.log(count)
     return count;
 }
-const result = countLetter("e", "engineer");
-console.log(result);
+countDigits("ad2a54y79wet0sfgb9");
