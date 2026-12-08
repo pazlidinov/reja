@@ -2,7 +2,8 @@ const http = require("http")
 
 const mongodb = require("mongodb")
 let db;
-const connectionString = "mongodb+srv://pazlidinovg_db_user:BKXaioQjMPUGyeTO@reja.v4ipawz.mongodb.net/"
+const connectionString =
+    "mongodb+srv://pazlidinovg_db_user:BKXaioQjMPUGyeTO@reja.v4ipawz.mongodb.net/Reja?retryWrites=true&w=majority";
 
 mongodb.connect(connectionString, {
     userNewUrlParser: true,
@@ -12,7 +13,7 @@ mongodb.connect(connectionString, {
         if (err) console.log("ERROR on connection MongoDB")
         else {
             console.log("MongoDB connection succed")
-            module.exports=client
+            module.exports = client
             const app = require('./app')
             const server = http.createServer(app);
             let PORT = 3000;
